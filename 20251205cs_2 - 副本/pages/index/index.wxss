@@ -1,0 +1,260 @@
+/* *index.wxss*
+page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.scrollarea {
+  flex: 1;
+  overflow-y: hidden;
+}
+
+.userinfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #aaa;
+  width: 80%;
+}
+
+.userinfo-avatar {
+  overflow: hidden;
+  width: 128rpx;
+  height: 128rpx;
+  margin: 20rpx;
+  border-radius: 50%;
+}
+
+.usermotto {
+  margin-top: 300px;
+}
+
+.avatar-wrapper {
+  padding: 0;
+  width: 56px !important;
+  border-radius: 8px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.avatar {
+  display: block;
+  width: 56px;
+  height: 56px;
+}
+
+.nickname-wrapper {
+  display: flex;
+  width: 100%;
+  padding: 16px;
+  box-sizing: border-box;
+  border-top: .5px solid rgba(0, 0, 0, 0.1);
+  border-bottom: .5px solid rgba(0, 0, 0, 0.1);
+  color: black;
+}
+
+.nickname-label {
+  width: 105px;
+}
+
+.nickname-input {
+  flex: 1;
+} */
+
+page {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+/* 背景图样式：占满整个屏幕 */
+.bg-img {
+  position: fixed; /* 固定在屏幕，不随滚动偏移 */
+  top: 0;
+  left: 0;
+  width: 100%; /* 视口宽度 */
+  height: 100%; /* 视口高度 */
+  z-index: -1; /* 放在内容下方，不遮挡 */
+  /* 适配图片显示 */
+  object-fit: cover; /* 等价于 background-size: cover */
+}
+
+
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  /* background-image:url('../../images/logy_bg.png'); */
+  background-size: cover;
+  background-position: center;
+  padding: 15rpx;
+  box-sizing: border-box;
+}
+/* 外层容器：底色凸显 + 横向布局 + 居中对齐 */
+.brand-container {
+  display: flex;
+  align-items: center; /* 垂直居中 */
+  gap: 12rpx; /* logo与公司名间距 */
+  background-color: rgba(255, 255, 255, 0.8); /* 白色透明背景 */
+  padding: 16rpx 24rpx; /* 内边距，适配小程序rpx单位 */
+  border-radius: 8rpx; /* 圆角优化视觉 */
+  width: 100%; /* 覆盖整个屏幕宽度 */
+  position: absolute; /* 绝对定位 */
+  top: 20rpx; /* 距离顶部20rpx */
+  left: 0; /* 距离左侧0 */
+  right: 0; /* 距离右侧0 */
+  z-index: 10; /* 确保显示在背景图上方 */
+  box-sizing: border-box; /* 确保padding不影响宽度 */
+}
+
+/* logo样式：固定宽度，高度自适应 */
+.brand-logo {
+  width: 96rpx; /* 小程序推荐用rpx适配不同屏幕 */
+  height: auto; /* 保持图片比例 */
+}
+
+/* 公司名样式：颜色贴近logo，字体加粗 */
+.company-name {
+  font-size: 32rpx; /* 小程序常用字号 */
+  font-weight: 600; /* 加粗突出 */
+  color: #0066cc; /* 深蓝色，可根据logo颜色调整 */
+}
+
+/* 顶部标题样式 */
+.header {
+  display: flex;
+  align-items: center;
+  margin: 200rpx 0 10rpx 0;
+}
+
+/* 红色区域的Logo样式 */
+.company-logo {
+  width: 100rpx; /* 宽度（可根据需求调整） */
+  height: 100rpx; /* 高度（可根据需求调整） */
+  /* margin-right: 20rpx; 与文字的间距 */
+  /* 2. 定位调整（精准固定位置，需配合父容器） */
+  position: relative; /* 相对定位（基于自身原始位置调整） */
+  top: 30rpx; /* 垂直方向：正值向下，负值向上 */
+  left: -280rpx; /* 水平方向：正值向右，负值向左 */
+}
+
+.logo {
+  width: 120rpx;
+  height: 120rpx;
+  margin-right: 30rpx;
+}
+
+.title-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* 垂直居中 */
+  align-items: center; /* 水平居中 */
+}
+
+.main-title {
+  font-size: 40rpx;
+  font-weight: bold;
+  /* color: #333; */
+  color: #ffffff;
+  margin-bottom: 10rpx;
+}
+
+.sub-title {
+  font-size: 26rpx;
+  color: #666;
+}
+
+/* 功能按钮列表 */
+.button-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28rpx;
+  margin-bottom: 130rpx;
+  /* 核心：增加横向宽度 */
+  width: 100%; /* 占满父容器宽度（最常用） */
+  /* 可选方案1：固定宽度（按需调整数值） */
+  /* width: 400rpx; */
+  /* 可选方案2：最小宽度（保证基础宽度，内容多则自动撑开） */
+  /* min-width: 380rpx; */
+}
+
+.function-btn {
+  display: flex;
+  align-items: center;
+  background-color: #00bfa5;
+  color: white;
+  border-radius: 15rpx;
+  padding: 22rpx;
+  /* text-align: left; */
+  font-size: 30rpx;
+  height: 90rpx;
+  line-height: normal;
+}
+
+.btn-icon {
+  width: 50rpx;
+  height: 50rpx;
+  margin-right: 30rpx;
+}
+
+.btn-text {
+  /* 1. 开启弹性布局：让这个元素内部的子元素可以用flex的方式排列 */
+  display: flex;
+  /* 2. 弹性布局的排列方向：子元素垂直排列（列方向），比如按钮里的两行文字上下放 */
+  flex-direction: column;
+  /* 3. 占满父容器空间：让这个元素在父容器中尽可能占满剩余的横向/纵向空间（取决于flex方向） */
+  flex-grow: 1;
+  /* 核心：设置padding */
+  /* padding: 10rpx 15rpx; 上下10rpx，左右15rpx（最常用） */
+}
+
+.cn-text {
+  font-size: 28rpx;
+  margin-bottom: 5rpx;
+}
+
+.en-text {
+  font-size: 28rpx;
+  opacity: 1;
+}
+.en-text-1 {
+  font-size: 22rpx;
+  opacity: 1;
+}
+
+/* 底部网址 */
+/* .footer {
+  margin: 15rpx 0 30rpx 0;
+  text-align: center;
+}
+
+.footer-text {
+  font-size: 32rpx;
+  color: white;
+  letter-spacing: 2rpx;
+} */
+/* 底部链接区域（带白色透明底图） */
+.link-group {
+  position: relative;
+  text-align: center;
+  padding: 20rpx;
+}
+/* 白色透明底图（通过背景实现） */
+.link-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8); /* 白色透明 */
+  border-radius: 10rpx;
+  z-index: 1;
+}
+.link-text {
+  display: block;
+  font-size: 26rpx;
+  color: #ffffff;
+  margin: 10rpx 0;
+  position: relative;
+  z-index: 2;
+}

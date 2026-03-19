@@ -1,0 +1,123 @@
+<view class="container">
+  <!-- 标题区域 -->
+  <view class="title-box">
+    <view class="title">单位换算</view>
+    <view class="title-en">Conversion</view>
+  </view>
+
+  <!-- 流量换算 -->
+  <view class="conversion-group">
+    <view class="conversion-title">流量(Flow Rate)</view>
+    
+    <view class="conversion-item">
+      <input 
+        class="input" 
+        type="number" 
+        value="{{flowGpm}}" 
+        bindinput="onFlowGpmInput" 
+      />
+      <text class="unit">gpm</text>
+      <image class="clear-btn" src="/images/x.png" bindtap="onFlowGpmInput" data-value="" mode="aspectFit"></image>
+      <button class="conversion-btn" bindtap="convertFlowGpm">换算(Conversion)</button>
+    </view>
+    
+    <view class="conversion-item">
+      <input 
+        class="input" 
+        type="number" 
+        value="{{flowLmin}}" 
+        bindinput="onFlowLminInput" 
+      />
+      <text class="unit">L/min</text>
+      <image class="clear-btn" src="/images/x.png" bindtap="onFlowLminInput" data-value="" mode="aspectFit"></image>
+      <button class="conversion-btn" bindtap="convertFlowLmin">换算(Conversion)</button>
+    </view>
+    
+    <view class="conversion-item">
+      <input 
+        class="input" 
+        type="number" 
+        value="{{flowM3h}}" 
+        bindinput="onFlowM3hInput" 
+      />
+      <text class="unit">m³/h</text>
+      <image class="clear-btn" src="/images/x.png" bindtap="onFlowM3hInput" data-value="" mode="aspectFit"></image>
+      <button class="conversion-btn" bindtap="convertFlowM3h">换算(Conversion)</button>
+    </view>
+  </view>
+
+  <!-- 功率换算 -->
+  <view class="conversion-group">
+    <view class="conversion-title">功率(Power)</view>
+    
+    <view class="conversion-item">
+      <input 
+        class="input" 
+        type="number" 
+        value="{{powerHp}}" 
+        bindinput="onPowerHpInput" 
+      />
+      <text class="unit">hp</text>
+      <image class="clear-btn" src="/images/x.png" bindtap="onPowerHpInput" data-value="" mode="aspectFit"></image>
+      <button class="conversion-btn" bindtap="convertPowerHp">换算(Conversion)</button>
+    </view>
+    
+    <view class="conversion-item">
+      <input 
+        class="input" 
+        type="number" 
+        value="{{powerKw}}" 
+        bindinput="onPowerKwInput" 
+      />
+      <text class="unit">kW</text>
+      <image class="clear-btn" src="/images/x.png" bindtap="onPowerKwInput" data-value="" mode="aspectFit"></image>
+      <button class="conversion-btn" bindtap="convertPowerKw">换算(Conversion)</button>
+    </view>
+  </view>
+
+  <!-- 压力换算 -->
+  <view class="conversion-group">
+    <view class="conversion-title">压力(Pressure)</view>
+    
+    <view class="conversion-item">
+      <input 
+        class="input" 
+        type="number" 
+        value="{{pressureBar}}" 
+        bindinput="onPressureBarInput" 
+      />
+      <text class="unit">bar</text>
+      <image class="clear-btn" src="/images/x.png" bindtap="onPressureBarInput" data-value="" mode="aspectFit"></image>
+      <button class="conversion-btn" bindtap="convertPressureBar">换算(Conversion)</button>
+    </view>
+    
+    <view class="conversion-item">
+      <input 
+        class="input" 
+        type="number" 
+        value="{{pressureMpa}}" 
+        bindinput="onPressureMpaInput" 
+      />
+      <text class="unit">Mpa</text>
+      <image class="clear-btn" src="/images/x.png" bindtap="onPressureMpaInput" data-value="" mode="aspectFit"></image>
+      <button class="conversion-btn" bindtap="convertPressureMpa">换算(Conversion)</button>
+    </view>
+    
+    <view class="conversion-item">
+      <input 
+        class="input" 
+        type="number" 
+        value="{{pressurePsi}}" 
+        bindinput="onPressurePsiInput" 
+      />
+      <text class="unit">psi</text>
+      <image class="clear-btn" src="/images/x.png" bindtap="onPressurePsiInput" data-value="" mode="aspectFit"></image>
+      <button class="conversion-btn" bindtap="convertPressurePsi">换算(Conversion)</button>
+    </view>
+  </view>
+
+  <!-- 返回按钮 -->
+  <view class="btn-box">
+    <button class="btn back-btn" bindtap="onBackTap">返回(Back)</button>
+  </view>
+</view>

@@ -1,0 +1,157 @@
+page {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.container {
+  width: 100%;
+  height: 100%;
+  padding: 20rpx 40rpx 20rpx 40rpx;
+  margin: 0;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  position: relative;
+}
+
+/* 底部提示容器 */
+.footer-tips {
+  margin-top: auto;
+  padding-top: 40rpx;
+}
+
+.title-box {
+  text-align: center;
+  margin: 30rpx 0;
+}
+
+.title {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #333;
+}
+
+.title-en {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #666;
+  margin-top: 5rpx;
+}
+
+/* 换算组样式 */
+.conversion-group {
+  margin-bottom: 30rpx;
+  padding: 20rpx 20rpx 20rpx 20rpx;
+  border-radius: 10rpx;
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+/* 换算标题样式 */
+.conversion-title {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20rpx;
+}
+
+/* 换算项样式 */
+.conversion-item {
+  display: flex;
+  align-items: center;
+  margin: 20rpx 0;
+}
+
+.input {
+  width: 105rpx;
+  height: 60rpx;
+  border: 1px solid #ddd;
+  border-radius: 8rpx;
+  padding: 0 15rpx;
+  font-size: 28rpx;
+}
+
+.unit {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #666;
+  margin: 0 10rpx;
+  width: 70rpx;
+  text-align: center;
+  /* padding: 0 5rpx; */
+}
+
+.clear-btn {
+  width: 30rpx;
+  height: 30rpx;
+  margin: 10rpx 30rpx 10rpx 5rpx;
+  cursor: pointer;
+  align-self: center;
+  flex-shrink: 0;
+}
+
+/* 换算按钮样式 */
+.conversion-btn {
+  width: 80%;
+  height: 60rpx;
+  line-height: 60rpx;
+  font-size: 24rpx;
+  border-radius: 8rpx;
+  background: #00c853;
+  color: #fff;
+  text-align: center;
+  font-weight: bold;
+  margin-left: 20rpx;
+  padding: 0;
+  border: none;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
+.btn-box {
+  display: flex;
+  flex-direction: column;
+  margin: 50rpx 0;
+}
+
+.btn-box .btn {
+  margin-bottom: 20rpx;
+}
+
+.btn {
+  height: 80rpx;
+  line-height: 80rpx;
+  font-size: 32rpx;
+  border-radius: 10rpx;
+  background: #00c853;
+  color: #fff;
+  text-align: center;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.back-btn {
+  background: #00c853;
+}
+
+.tips {
+  text-align: center;
+  font-weight: bold;
+  color: #666;
+  margin-bottom: 20rpx;
+}
+
+.tips-en {
+  text-align: center;
+  font-weight: bold;
+  color: #999;
+  margin-bottom: 5rpx;
+}

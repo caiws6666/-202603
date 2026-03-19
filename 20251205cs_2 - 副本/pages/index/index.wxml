@@ -1,0 +1,118 @@
+<!-- index.wxml
+<scroll-view class="scrollarea" scroll-y type="list">
+  <view class="container">
+    <view class="userinfo">
+      <block wx:if="{{canIUseNicknameComp && !hasUserInfo}}">
+        <button class="avatar-wrapper" open-type="chooseAvatar" bind:chooseavatar="onChooseAvatar">
+          <image class="avatar" src="{{userInfo.avatarUrl}}"></image>
+        </button>
+        <view class="nickname-wrapper">
+          <text class="nickname-label">昵称</text>
+          <input type="nickname" class="nickname-input" placeholder="请输入昵称" bind:change="onInputChange" />
+        </view>
+      </block>
+      <block wx:elif="{{!hasUserInfo}}">
+        <button wx:if="{{canIUseGetUserProfile}}" bindtap="getUserProfile"> 获取头像昵称 </button>
+        <view wx:else> 请使用2.10.4及以上版本基础库 </view>
+      </block>
+      <block wx:else>
+        <image bindtap="bindViewTap" class="userinfo-avatar" src="{{userInfo.avatarUrl}}" mode="cover"></image>
+        <text class="userinfo-nickname">{{userInfo.nickName}}</text>
+      </block>
+    </view>
+    <view class="usermotto">
+      <text class="user-motto">{{motto}}</text>     
+    </view>
+    <text>\n陈跃（江苏）技术有限公司</text>
+  </view>
+</scroll-view> -->
+
+<!-- 首页 -->
+<image class="bg-img" src="/images/logy_bg8.jpg" mode="widthFix"></image>
+
+<view class="container" >
+  <!-- 顶部标题区域 -->
+  <!-- 核心展示容器：logo+公司名横向排列 -->
+  <view class="brand-container">
+    <!-- logo图片：替换src为你的实际logo链接（本地/CDN均可） -->
+    <image class="brand-logo" src="/images/cy_logy-4.png" mode="widthFix"></image>
+    <!-- 公司名称：可替换为你需要展示的名称 -->
+    <text class="company-name">陈跃(江苏)技术有限公司</text>
+  </view>
+  <view class="header">
+    <view class="title-container">
+      <text class="main-title">高压水射流计算软件</text>
+    </view>
+  </view>
+  
+  <!-- 功能按钮区域 -->
+  <view class="button-list">
+    <button class="function-btn" bindtap="onPowerCalculate">
+      <view class="btn-text">
+        <text class="en-text">Power Calculate</text>
+         <text class="cn-text">功率计算</text>
+      </view>
+    </button>
+    
+    <button class="function-btn" bindtap="onFlowCalculate">
+      <!-- <image src="/images/icon_flow.png" class="btn-icon"></image> -->
+      <view class="btn-text">
+
+        <text class="en-text">Flow Calculate</text>
+        <text class="cn-text">流量计算</text>
+      </view>
+    </button>
+    
+    <button class="function-btn" bindtap="onFlowRateCalculate">
+      <!-- <image src="/images/icon_flowrate.png" class="btn-icon"></image> -->
+      <view class="btn-text">
+        <text class="en-text">Flow Rate</text>
+        <text class="cn-text">变速流量计算</text>
+      </view>
+    </button>
+    
+    <button class="function-btn" bindtap="onNozzleDiaCalculate">
+      <!-- <image src="/images/icon_nozzle.png" class="btn-icon"></image> -->
+      <view class="btn-text">
+        <text class="en-text">Nozzle Dia.</text>
+        <text class="cn-text">喷嘴孔径计算</text>
+      </view>
+    </button>
+    
+    <button class="function-btn" bindtap="onNozzleIndexCalculate">
+      <!-- <image src="/images/icon_index.png" class="btn-icon"></image> -->
+      <view class="btn-text">
+        <text class="en-text">Nozzle Index Number</text>
+        <text class="cn-text">喷嘴索引号计算</text>
+      </view>
+    </button>
+    
+    <button class="function-btn" bindtap="onFlushingForceCalculate">
+      <!-- <image src="/images/icon_force.png" class="btn-icon"></image> -->
+      <view class="btn-text">
+        <text class="en-text">Flushing Force</text>
+        <text class="cn-text">冲击力计算</text>
+      </view>
+    </button>
+    
+    <button class="function-btn" bindtap="onConversion">
+      <!-- <image src="images/" class="btn-icon"></image> -->
+      <view class="btn-text">
+        <text class="en-text">Conversion</text>
+        <text class="cn-text">单位换算</text>
+      </view>
+    </button>
+  </view>
+  
+  <!-- 底部网址 -->
+  <!-- <view class="footer">
+    <text class="footer-text">www.chinachenyue.com\nwww.chenyuetechnology.com</text>
+  </view> -->
+    <!--<!-- 底部链接区域（带白色透明底图） -->
+  <view class="link-group">
+    <!-- 白色透明底图（通过背景实现） -->
+    <view class="link-bg"></view>
+    <text class="link-text">www.chinachenyue.com</text>
+    <text class="link-text">www.chenyuetechnology.com</text>
+  </view>
+</view>

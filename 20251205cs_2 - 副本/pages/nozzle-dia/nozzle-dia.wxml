@@ -1,0 +1,77 @@
+<view class="container">
+  <!-- 标题区域 -->
+  <view class="title-box">
+    <view class="title">喷嘴孔径计算</view>
+    <view class="title-en">Nozzle Dia</view>
+  </view>
+
+  <!-- 输入区域 -->
+  <view class="input-item">
+    <text class="label">压力Pressure:</text>
+    <input 
+      class="input" 
+      type="number" 
+      value="{{pressure}}" 
+      bindinput="onPressureInput" 
+    />
+    <text class="unit">bar</text>
+    <image class="clear-btn" src="/images/x.png" bindtap="onPressureInput" data-value="" mode="aspectFit"></image>
+  </view>
+
+  <view class="input-item">
+    <text class="label">流量Flow:</text>
+    <input 
+      class="input" 
+      type="number" 
+      value="{{flow}}" 
+      bindinput="onFlowInput" 
+    />
+    <text class="unit">L/min</text>
+    <image class="clear-btn" src="/images/x.png" bindtap="onFlowInput" data-value="" mode="aspectFit"></image>
+  </view>
+
+  <view class="input-item">
+    <text class="label">喷嘴个数Num:</text>
+    <input 
+      class="input" 
+      type="number" 
+      value="{{num}}" 
+      bindinput="onNumInput" 
+    />
+    <text class="unit">n</text>
+    <image class="clear-btn" src="/images/x.png" bindtap="onNumInput" data-value="" mode="aspectFit"></image>
+  </view>
+
+  <view class="input-item">
+    <text class="label">喷嘴直径Nozzle Dia:</text>
+    <input class="input" type="number" value="{{nozzleDia}}" disabled />
+    <text class="unit">mm</text>
+    <image class="clear-btn" src="/images/x.png" bindtap="onClearNozzleDia" mode="aspectFit"></image>
+  </view>
+
+  <!-- 喷枪类型选择 -->
+  <view class="unit-select">
+    <radio-group bindchange="switchGunType">
+      <label class="radio-item">
+        <radio value="hard" checked="{{gunType === 'hard'}}" />
+        <text>硬质喷枪(Hard spray gun)</text>
+      </label>
+      <label class="radio-item">
+        <radio value="flexible" checked="{{gunType === 'flexible'}}" />
+        <text>柔性喷枪(Flexible spray gun)</text>
+      </label>
+    </radio-group>
+  </view>
+
+  <!-- 按钮区域 -->
+  <view class="btn-box">
+    <button class="btn calculate-btn" bindtap="onCalculateTap">计算(Calculate)</button>
+    <button class="btn back-btn" bindtap="onBackTap">返回(Back)</button>
+  </view>
+
+  <!-- 底部提示 -->
+  <view class="footer-tips">
+    <view class="tips">提示：将需要计算的输入框删空。</view>
+    <view class="tips-en">Tip: Empty the input box that needs to be calculated</view>
+  </view>
+</view>

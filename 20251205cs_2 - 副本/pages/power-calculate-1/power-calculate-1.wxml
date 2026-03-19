@@ -1,0 +1,66 @@
+<view class="container">
+  <!-- 标题区域 -->
+  <view class="title-box">
+    <image class="logo" src="/images/cy_logy-4.png"></image>
+    <view class="title">功率计算</view>
+    <view class="title-en">Power Calculate</view>
+  </view>
+
+  <!-- 输入区域 -->
+  <view class="input-item">
+    <text class="label">压力Pressure:</text>
+    <input 
+      class="input" 
+      type="number" 
+      value="{{pressure}}" 
+      bindinput="onPressureInput" 
+    />
+    <text class="unit">bar</text> 
+    <image class="clear-btn" src="/images/x.png" bindtap="onPressureInput" data-value="" mode="aspectFit"></image>
+  </view>
+
+  <view class="input-item">
+    <text class="label">流量Flow:</text>
+    <input 
+      class="input" 
+      type="number" 
+      value="{{flow}}" 
+      bindinput="onFlowInput" 
+    />
+    <text class="unit">L/min</text>
+    <image class="clear-btn" src="/images/x.png" bindtap="onFlowInput" data-value="" mode="aspectFit"></image>
+  </view>
+
+  <view class="input-item">
+    <text class="label">功率Power:</text>
+    <input class="input" type="number" value="{{power}}" disabled />
+    <text class="unit"></text> 
+    <image class="clear-btn" src="/images/x.png" bindtap="onClearPower" mode="aspectFit"></image>
+  </view>
+
+  <!-- 单位选择 -->
+  <view class="unit-select">
+    <radio-group bindchange="switchUnit">
+      <label class="radio-item">
+        <radio value="kW" checked="{{unit === 'kW'}}" />
+        <text>千瓦Kilowatt (kW)</text>
+      </label>
+      <label class="radio-item">
+        <radio value="HP" checked="{{unit === 'HP'}}" />
+        <text>马力horsepower (HP)</text>
+      </label>
+    </radio-group>
+  </view>
+
+  <!-- 按钮区域 -->
+  <view class="btn-box">
+    <button class="btn calculate-btn" bindtap="onCalculateTap">计算(Calculate)</button>
+    <button class="btn back-btn" bindtap="onBackTap">返回(Back)</button>
+  </view>
+
+  <!-- 底部提示 -->
+  <view class="footer-tips">
+    <view class="tips">计算结果,仅供参考</view>
+    <view class="tips-en">The calculation results are for reference only</view>
+  </view>
+</view>

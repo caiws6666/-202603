@@ -1,0 +1,65 @@
+<view class="container">
+  <!-- 标题区域 -->
+  <view class="title-box">
+    <view class="title">冲击力计算</view>
+    <view class="title-en">Flushing Force Calculate</view>
+  </view>
+
+  <!-- 输入区域 -->
+  <view class="input-item">
+    <text class="label">压力Pressure:</text>
+    <input 
+      class="input" 
+      type="number" 
+      value="{{pressure}}" 
+      bindinput="onPressureInput" 
+    />
+    <text class="unit">bar</text>
+    <image class="clear-btn" src="/images/x.png" bindtap="onPressureInput" data-value="" mode="aspectFit"></image>
+  </view>
+
+  <view class="input-item">
+    <text class="label">流量Flow:</text>
+    <input 
+      class="input" 
+      type="number" 
+      value="{{flow}}" 
+      bindinput="onFlowInput" 
+    />
+    <text class="unit">L/min</text>
+    <image class="clear-btn" src="/images/x.png" bindtap="onFlowInput" data-value="" mode="aspectFit"></image>
+  </view>
+
+  <view class="input-item">
+    <text class="label">速度Velocity:</text>
+    <input class="input" type="number" value="{{velocity}}" disabled />
+    <text class="unit">m/s</text>
+    <image class="clear-btn" src="/images/x.png" bindtap="onClearVelocity" mode="aspectFit"></image>
+  </view>
+
+  <view class="input-item">
+    <text class="label">冲击力Force:</text>
+    <input class="input" type="number" value="{{force}}" disabled />
+    <text class="unit">N</text>
+    <image class="clear-btn" src="/images/x.png" bindtap="onClearForce" mode="aspectFit"></image>
+  </view>
+
+  <view class="input-item">
+    <text class="label">冲击力Force:</text>
+    <input class="input" type="number" value="{{forceKgf}}" disabled />
+    <text class="unit">kgf</text>
+    <image class="clear-btn" src="/images/x.png" bindtap="onClearForceKgf" mode="aspectFit"></image>
+  </view>
+
+  <!-- 按钮区域 -->
+  <view class="btn-box">
+    <button class="btn calculate-btn" bindtap="onCalculateTap">计算(Calculate)</button>
+    <button class="btn back-btn" bindtap="onBackTap">返回(Back)</button>
+  </view>
+
+  <!-- 底部提示 -->
+  <view class="footer-tips">
+    <view class="tips">计算结果,仅供参考</view>
+    <view class="tips-en">The calculation results are for reference only</view>
+  </view>
+</view>

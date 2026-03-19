@@ -1,0 +1,58 @@
+<view class="container">
+  <!-- 标题区域 -->
+  <view class="title-box">
+    <view class="title">喷嘴索引号计算</view>
+    <view class="title-en">Nozzle Index Number</view>
+  </view>
+
+  <!-- 输入区域 -->
+  <view class="input-item">
+    <text class="label">压力Pressure:</text>
+    <input 
+      class="input" 
+      type="number" 
+      value="{{pressure}}" 
+      bindinput="onPressureInput" 
+    />
+    <text class="unit">bar</text>
+    <image class="clear-btn" src="/images/x.png" bindtap="onPressureInput" data-value="" mode="aspectFit"></image>
+  </view>
+
+  <view class="input-item">
+    <text class="label">流量Flow:</text>
+    <input 
+      class="input" 
+      type="number" 
+      value="{{flow}}" 
+      bindinput="onFlowInput" 
+    />
+    <text class="unit">L/min</text>
+    <image class="clear-btn" src="/images/x.png" bindtap="onFlowInput" data-value="" mode="aspectFit"></image>
+  </view>
+
+  <view class="input-item">
+    <text class="label">喷嘴孔径Nozzle Dia:</text>
+    <input class="input" type="number" value="{{nozzleDia}}" disabled />
+    <text class="unit">mm</text>
+    <image class="clear-btn" src="/images/x.png" bindtap="onClearNozzleDia" mode="aspectFit"></image>
+  </view>
+
+  <view class="input-item">
+    <text class="label">喷嘴索引号Index Number:</text>
+    <input class="input" type="number" value="{{indexNumber}}" disabled />
+    <text class="unit"></text>
+    <image class="clear-btn" src="/images/x.png" bindtap="onClearIndexNumber" mode="aspectFit"></image>
+  </view>
+
+  <!-- 按钮区域 -->
+  <view class="btn-box">
+    <button class="btn calculate-btn" bindtap="onCalculateTap">计算(Calculate)</button>
+    <button class="btn back-btn" bindtap="onBackTap">返回(Back)</button>
+  </view>
+
+  <!-- 底部提示 -->
+  <view class="footer-tips">
+    <view class="tips">提示：只能计算喷嘴索引号</view>
+    <view class="tips-en">Tip: Only the nozzle index number can be calculated</view>
+  </view>
+</view>
