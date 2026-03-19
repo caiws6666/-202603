@@ -1,0 +1,21 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/power-calculate-1/power-calculate-1",
+    "pages/flow-calculate/flow-calculate",
+    "pages/flow-rate/flow-rate",
+    "pages/nozzle-dia/nozzle-dia",
+    "pages/nozzle-index/nozzle-index",
+    "pages/conversion/conversion",
+    "pages/flushing-force/flushing-force"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "Water Jetting Calculator",
+    "navigationBarBackgroundColor": "#ffffff"
+  },
+  "style": "v2",
+  "componentFramework": "glass-easel",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}
